@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bnl1144b6gukr"]
+
+[ext_resource type="Script" uid="uid://d12u1i3ip2fg0" path="res://change_scene_button.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="VBoxContainer" unique_id=202882986]
+offset_right = 41.0
+offset_bottom = 31.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="PlayGame" type="Button" parent="." unique_id=1984375922]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Play"
+script = ExtResource("1_06t4h")
+scene_to_change_to = "PlayMenu"

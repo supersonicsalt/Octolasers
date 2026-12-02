@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://f1g27kp4pjxn"]
+
+[ext_resource type="Script" uid="uid://drv6ani2sbg1c" path="res://main_tree.gd" id="1_701gk"]
+[ext_resource type="PackedScene" uid="uid://ckmfsqnkr4qnu" path="res://scene_manager.tscn" id="1_ldp6l"]
+
+[node name="MainTree" type="Control" unique_id=778164427]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_701gk")
+
+[node name="SceneManager" parent="." unique_id=990631444 instance=ExtResource("1_ldp6l")]
+layout_mode = 1

@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://bnwqops64dkhx"]
 
-[ext_resource type="Script" uid="uid://bmmvdfumlew05" path="res://GameBoard.gd" id="1_13qgv"]
-[ext_resource type="Script" uid="uid://dhfcyteycjnwh" path="res://BackgroundGrid.gd" id="2_u5pr3"]
+[ext_resource type="Script" uid="uid://bmmvdfumlew05" path="res://game_board.gd" id="1_i37i2"]
+[ext_resource type="Script" uid="uid://dhfcyteycjnwh" path="res://background_grid.gd" id="2_17g6i"]
 
 [node name="GameBoard" type="Node2D" unique_id=1084372656]
-script = ExtResource("1_13qgv")
+script = ExtResource("1_i37i2")
 
 [node name="BackgroundGrid" type="TileMapLayer" parent="." unique_id=1680769613]
-script = ExtResource("2_u5pr3")
+script = ExtResource("2_17g6i")
 
 [node name="LaserGrids" type="Node2D" parent="." unique_id=1255507616]
 
