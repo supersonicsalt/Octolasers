@@ -1,6 +1,13 @@
-extends Node
+extends Control
 
 class_name SceneManager
+
+static var self_scene:SceneManager
+
+func _ready() -> void:
+	assert(self_scene == null, "cannot instantiate multiple Scene manager")
+	self_scene = self
+	SceneManager.add_scene_to_parent("MainMenu", self_scene)
 
 const preloaded_scenes:Dictionary[String,Resource] = {
 	"MainMenu" = preload("res://main_menu.tscn"),
@@ -15,6 +22,5 @@ static func get_preloaded_scene(scene_to_get:String) -> Resource:
 static func add_scene_to_parent(scene_to_add:String, parent_node:Node) -> void:
 	parent_node.add_child(get_preloaded_scene(scene_to_add).instantiate())
 
-
 static func change_to_scene(scene_to_change_to:String) -> void:
-	pass
+	add_scene_to_parent(scene_to_change_to, self_scene)

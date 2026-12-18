@@ -11,7 +11,6 @@ config_version=5
 [application]
 
 config/name="Octolasers"
-run/main_scene="uid://f1g27kp4pjxn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
