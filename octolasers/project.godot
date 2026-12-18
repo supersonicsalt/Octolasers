@@ -11,12 +11,12 @@ config_version=5
 [application]
 
 config/name="Octolasers"
+run/main_scene="uid://ckmfsqnkr4qnu"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [display]
 
-window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
 [gui]
